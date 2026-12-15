@@ -19,7 +19,7 @@ Verity updates itself. It checks for a new version every few hours, downloads it
 Each release lists the installer's SHA-256. To check yours, run this in PowerShell:
 
 ```powershell
-Get-FileHash .\Verity-Setup-1.1.2.exe -Algorithm SHA256
+Get-FileHash .\Verity-Setup-1.1.3.exe -Algorithm SHA256
 ```
 
 ---
