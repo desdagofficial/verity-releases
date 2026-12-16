@@ -1,8 +1,24 @@
 {
   "verity": "hymns",
   "v": 1,
-  "made": "2026-12-16T19:53:09.775Z",
+  "made": "2026-12-16T20:00:13.625Z",
   "packs": [
+    {
+      "id": "modern",
+      "name": "Modern worship songs",
+      "description": "New songs written for Verity and given to the public domain: free to sing, show, record and share, no licence needed.",
+      "count": 10,
+      "sample": [
+        "Morning Mercies",
+        "Light of the City",
+        "Hallelujah, He Is Risen",
+        "Holy Spirit, Fill This Place"
+      ],
+      "file": "modern.json",
+      "size": 8203,
+      "sha256": "1ed3b1aa16431b22ba96ce7ea54835b12928882b803068d077b75b3c5c4237ca",
+      "version": "1ed3b1aa1643"
+    },
     {
       "id": "methodist",
       "name": "Methodist hymns",
@@ -146,6 +162,2630 @@
       "size": 12747,
       "sha256": "edf608287887717d273e522a9f430d48d2f40d8be79ec0e3887913ed297a78c0",
       "version": "edf608287887"
+    }
+  ],
+  "hymns": [
+    {
+      "id": "pd-tis-so-sweet-to-trust-in-jesus",
+      "title": "'Tis So Sweet to Trust in Jesus",
+      "author": "Louisa M. R. Stead (1882)",
+      "first": "'Tis so sweet to trust in Jesus,",
+      "tags": [
+        "Faith",
+        "Trust"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-a-mighty-fortress-is-our-god",
+      "title": "A Mighty Fortress Is Our God",
+      "author": "Martin Luther (1529), translated by Frederick H. Hedge (1853)",
+      "first": "A mighty fortress is our God,",
+      "tags": [
+        "Faith",
+        "Praise"
+      ],
+      "packs": [
+        "presbyterian",
+        "lutheran"
+      ]
+    },
+    {
+      "id": "pd-abide-with-me",
+      "title": "Abide with Me",
+      "author": "Henry F. Lyte (1847)",
+      "first": "Abide with me; fast falls the eventide;",
+      "tags": [
+        "Comfort",
+        "Evening"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-all-creatures-of-our-god-and-king",
+      "title": "All Creatures of Our God and King",
+      "author": "Francis of Assisi (1225), paraphrased by William H. Draper (1919)",
+      "first": "All creatures of our God and King,",
+      "tags": [
+        "Praise",
+        "Creation"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-all-hail-the-power-of-jesus-name",
+      "title": "All Hail the Power of Jesus' Name",
+      "author": "Edward Perronet (1779), altered by John Rippon (1787)",
+      "first": "All hail the power of Jesus' name!",
+      "tags": [
+        "Praise",
+        "Jesus"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian",
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-all-people-that-on-earth-do-dwell",
+      "title": "All People That on Earth Do Dwell",
+      "author": "Psalm 100, William Kethe (1561)",
+      "first": "All people that on earth do dwell,",
+      "tags": [
+        "Psalms",
+        "Praise"
+      ],
+      "packs": [
+        "presbyterian"
+      ]
+    },
+    {
+      "id": "pd-all-the-way-my-saviour-leads-me",
+      "title": "All the Way My Saviour Leads Me",
+      "author": "Fanny Crosby (1875)",
+      "first": "All the way my Saviour leads me;",
+      "tags": [
+        "Faith",
+        "Guidance"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-all-things-bright-and-beautiful",
+      "title": "All Things Bright and Beautiful",
+      "author": "Cecil Frances Alexander (1848)",
+      "first": "All things bright and beautiful,",
+      "tags": [
+        "Creation",
+        "Children"
+      ],
+      "packs": [
+        "anglican",
+        "children"
+      ]
+    },
+    {
+      "id": "pd-am-i-a-soldier-of-the-cross",
+      "title": "Am I a Soldier of the Cross?",
+      "author": "Isaac Watts (1724)",
+      "first": "Am I a soldier of the cross,",
+      "tags": [
+        "Victory",
+        "Consecration"
+      ],
+      "packs": [
+        "methodist"
+      ]
+    },
+    {
+      "id": "pd-amazing-grace",
+      "title": "Amazing Grace",
+      "author": "John Newton (1779); last verse anonymous (1829)",
+      "first": "Amazing grace! How sweet the sound",
+      "tags": [
+        "Grace",
+        "Salvation"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian",
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-and-can-it-be",
+      "title": "And Can It Be",
+      "author": "Charles Wesley (1738)",
+      "first": "And can it be that I should gain",
+      "tags": [
+        "Grace",
+        "Salvation"
+      ],
+      "packs": [
+        "methodist"
+      ]
+    },
+    {
+      "id": "pd-angels-from-the-realms-of-glory",
+      "title": "Angels from the Realms of Glory",
+      "author": "James Montgomery (1816)",
+      "first": "Angels from the realms of glory,",
+      "tags": [
+        "Christmas"
+      ],
+      "packs": [
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-angels-we-have-heard-on-high",
+      "title": "Angels We Have Heard on High",
+      "author": "French carol, translated by James Chadwick (1862)",
+      "first": "Angels we have heard on high,",
+      "tags": [
+        "Christmas"
+      ],
+      "packs": [
+        "catholic",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-are-you-washed-in-the-blood",
+      "title": "Are You Washed in the Blood?",
+      "author": "Elisha A. Hoffman (1878)",
+      "first": "Have you been to Jesus for the cleansing power?",
+      "tags": [
+        "Salvation",
+        "Invitation"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-at-calvary",
+      "title": "At Calvary",
+      "author": "William R. Newell (1895)",
+      "first": "Years I spent in vanity and pride,",
+      "tags": [
+        "The Cross",
+        "Grace"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-at-the-cross",
+      "title": "At the Cross",
+      "author": "Isaac Watts (1707), chorus by Ralph E. Hudson (1885)",
+      "first": "Alas! and did my Saviour bleed,",
+      "tags": [
+        "The Cross",
+        "Salvation"
+      ],
+      "packs": [
+        "methodist",
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-at-the-cross-her-station-keeping",
+      "title": "At the Cross Her Station Keeping",
+      "author": "Stabat Mater (13th century), translated by Edward Caswall (1849)",
+      "first": "At the cross her station keeping,",
+      "tags": [
+        "Lent",
+        "Mary"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-ave-maria",
+      "title": "Ave Maria",
+      "author": "Traditional prayer (Luke 1:28, 42)",
+      "first": "Ave Maria, gratia plena,",
+      "tags": [
+        "Latin",
+        "Mary"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-ave-verum-corpus",
+      "title": "Ave Verum Corpus",
+      "author": "14th century",
+      "first": "Ave verum corpus,",
+      "tags": [
+        "Latin",
+        "Communion"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-away-in-a-manger",
+      "title": "Away in a Manger",
+      "author": "Anonymous (1885); verse 3 by John T. McFarland (1904)",
+      "first": "Away in a manger, no crib for a bed,",
+      "tags": [
+        "Christmas",
+        "Children"
+      ],
+      "packs": [
+        "christmas-easter",
+        "children"
+      ]
+    },
+    {
+      "id": "pd-be-thou-my-vision",
+      "title": "Be Thou My Vision",
+      "author": "Irish, 8th century; translated by Mary E. Byrne (1905), versified by Eleanor H. Hull (1912)",
+      "first": "Be Thou my vision, O Lord of my heart;",
+      "tags": [
+        "Devotion",
+        "Prayer"
+      ],
+      "packs": [
+        "presbyterian",
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-beneath-the-cross-of-jesus",
+      "title": "Beneath the Cross of Jesus",
+      "author": "Elizabeth C. Clephane (1868)",
+      "first": "Beneath the cross of Jesus",
+      "tags": [
+        "The Cross"
+      ],
+      "packs": [
+        "presbyterian",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-blessed-assurance",
+      "title": "Blessed Assurance",
+      "author": "Fanny Crosby (1873)",
+      "first": "Blessed assurance, Jesus is mine!",
+      "tags": [
+        "Faith",
+        "Testimony"
+      ],
+      "packs": [
+        "methodist",
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-blessed-be-the-name",
+      "title": "Blessed Be the Name",
+      "author": "William H. Clark (verses, 19th century), chorus by Ralph E. Hudson (1888)",
+      "first": "All praise to Him who reigns above",
+      "tags": [
+        "Praise",
+        "Jesus"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-blest-be-the-tie-that-binds",
+      "title": "Blest Be the Tie That Binds",
+      "author": "John Fawcett (1782)",
+      "first": "Blest be the tie that binds",
+      "tags": [
+        "Church",
+        "Fellowship"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian",
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-break-thou-the-bread-of-life",
+      "title": "Break Thou the Bread of Life",
+      "author": "Mary A. Lathbury (1877)",
+      "first": "Break Thou the bread of life,",
+      "tags": [
+        "The Word",
+        "Communion"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-breathe-on-me-breath-of-god",
+      "title": "Breathe on Me, Breath of God",
+      "author": "Edwin Hatch (1878)",
+      "first": "Breathe on me, Breath of God,",
+      "tags": [
+        "Holy Spirit"
+      ],
+      "packs": [
+        "anglican",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-bringing-in-the-sheaves",
+      "title": "Bringing in the Sheaves",
+      "author": "Knowles Shaw (1874)",
+      "first": "Sowing in the morning, sowing seeds of kindness,",
+      "tags": [
+        "Mission",
+        "Harvest"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-built-on-the-rock",
+      "title": "Built on the Rock",
+      "author": "Nikolai F. S. Grundtvig (1837), translated by Carl Döving (1909)",
+      "first": "Built on the Rock the Church doth stand,",
+      "tags": [
+        "The Church"
+      ],
+      "packs": [
+        "lutheran"
+      ]
+    },
+    {
+      "id": "pd-christ-arose-low-in-the-grave-he-lay",
+      "title": "Christ Arose (Low in the Grave He Lay)",
+      "author": "Robert Lowry (1874)",
+      "first": "Low in the grave He lay,",
+      "tags": [
+        "Easter"
+      ],
+      "packs": [
+        "gospel",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-christ-returneth",
+      "title": "Christ Returneth",
+      "author": "H. L. Turner (1878)",
+      "first": "It may be at morn, when the day is awaking,",
+      "tags": [
+        "Second Coming"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-christ-the-lord-is-risen-today",
+      "title": "Christ the Lord Is Risen Today",
+      "author": "Charles Wesley (1739)",
+      "first": "Christ the Lord is risen today, Alleluia!",
+      "tags": [
+        "Easter"
+      ],
+      "packs": [
+        "methodist",
+        "anglican",
+        "lutheran",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-christmas-night",
+      "title": "Christmas Night",
+      "author": "Written for Verity by DesDag (2026)",
+      "first": "No room was left in Bethlehem,",
+      "tags": [
+        "Christmas"
+      ],
+      "packs": [
+        "modern"
+      ]
+    },
+    {
+      "id": "pd-close-to-thee",
+      "title": "Close to Thee",
+      "author": "Fanny Crosby (1874)",
+      "first": "Thou my everlasting portion,",
+      "tags": [
+        "Devotion"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-come-holy-ghost-creator-blest",
+      "title": "Come, Holy Ghost, Creator Blest",
+      "author": "Veni Creator Spiritus (9th century), translated by Edward Caswall (1849)",
+      "first": "Come, Holy Ghost, Creator blest,",
+      "tags": [
+        "Holy Spirit"
+      ],
+      "packs": [
+        "catholic",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-come-thou-almighty-king",
+      "title": "Come, Thou Almighty King",
+      "author": "Anonymous (about 1757)",
+      "first": "Come, Thou Almighty King,",
+      "tags": [
+        "Praise",
+        "Trinity"
+      ],
+      "packs": [
+        "presbyterian"
+      ]
+    },
+    {
+      "id": "pd-come-thou-fount-of-every-blessing",
+      "title": "Come, Thou Fount of Every Blessing",
+      "author": "Robert Robinson (1758)",
+      "first": "Come, Thou Fount of every blessing,",
+      "tags": [
+        "Praise",
+        "Grace"
+      ],
+      "packs": [
+        "methodist",
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-come-ye-thankful-people-come",
+      "title": "Come, Ye Thankful People, Come",
+      "author": "Henry Alford (1844)",
+      "first": "Come, ye thankful people, come,",
+      "tags": [
+        "Thanksgiving",
+        "Harvest"
+      ],
+      "packs": [
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-count-your-blessings",
+      "title": "Count Your Blessings",
+      "author": "Johnson Oatman Jr. (1897)",
+      "first": "When upon life's billows you are tempest tossed,",
+      "tags": [
+        "Thanksgiving",
+        "Faith"
+      ],
+      "packs": [
+        "methodist",
+        "gospel",
+        "children"
+      ]
+    },
+    {
+      "id": "pd-crown-him-with-many-crowns",
+      "title": "Crown Him with Many Crowns",
+      "author": "Matthew Bridges (1851) and Godfrey Thring (1874)",
+      "first": "Crown Him with many crowns,",
+      "tags": [
+        "Praise",
+        "Jesus",
+        "Easter"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian",
+        "anglican",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-does-jesus-care",
+      "title": "Does Jesus Care?",
+      "author": "Frank E. Graeff (1901)",
+      "first": "Does Jesus care when my heart is pained",
+      "tags": [
+        "Comfort"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-eternal-father-strong-to-save",
+      "title": "Eternal Father, Strong to Save",
+      "author": "William Whiting (1860)",
+      "first": "Eternal Father, strong to save,",
+      "tags": [
+        "Prayer"
+      ],
+      "packs": [
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-fairest-lord-jesus",
+      "title": "Fairest Lord Jesus",
+      "author": "German, 17th century (Münster Gesangbuch, 1677), translated 1850 and 1873",
+      "first": "Fairest Lord Jesus,",
+      "tags": [
+        "Praise",
+        "Jesus"
+      ],
+      "packs": [
+        "lutheran",
+        "children"
+      ]
+    },
+    {
+      "id": "pd-faith-of-our-fathers",
+      "title": "Faith of Our Fathers",
+      "author": "Frederick W. Faber (1849)",
+      "first": "Faith of our fathers, living still,",
+      "tags": [
+        "Faith",
+        "Church"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-fill-me-now",
+      "title": "Fill Me Now",
+      "author": "Elwood H. Stokes (1879)",
+      "first": "Hover o'er me, Holy Spirit,",
+      "tags": [
+        "Holy Spirit"
+      ],
+      "packs": [
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-for-all-the-saints",
+      "title": "For All the Saints",
+      "author": "William W. How (1864)",
+      "first": "For all the saints, who from their labours rest,",
+      "tags": [
+        "The Church"
+      ],
+      "packs": [
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-for-the-beauty-of-the-earth",
+      "title": "For the Beauty of the Earth",
+      "author": "Folliott S. Pierpoint (1864)",
+      "first": "For the beauty of the earth,",
+      "tags": [
+        "Praise",
+        "Thanksgiving",
+        "Creation"
+      ],
+      "packs": [
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-from-heaven-above-to-earth-i-come",
+      "title": "From Heaven Above to Earth I Come",
+      "author": "Martin Luther (1535), translated by Catherine Winkworth (1855)",
+      "first": "From heaven above to earth I come",
+      "tags": [
+        "Christmas"
+      ],
+      "packs": [
+        "lutheran",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-gloria-patri",
+      "title": "Gloria Patri",
+      "author": "Traditional (2nd century)",
+      "first": "Glory be to the Father,",
+      "tags": [
+        "Service music"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian",
+        "catholic",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-glorious-things-of-thee-are-spoken",
+      "title": "Glorious Things of Thee Are Spoken",
+      "author": "John Newton (1779)",
+      "first": "Glorious things of thee are spoken,",
+      "tags": [
+        "The Church"
+      ],
+      "packs": [
+        "presbyterian",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-glory-to-his-name",
+      "title": "Glory to His Name",
+      "author": "Elisha A. Hoffman (1878)",
+      "first": "Down at the cross where my Saviour died,",
+      "tags": [
+        "The Cross",
+        "Salvation"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-go-tell-it-on-the-mountain",
+      "title": "Go, Tell It on the Mountain",
+      "author": "African American spiritual; verses by John W. Work Jr. (1907)",
+      "first": "Go, tell it on the mountain,",
+      "tags": [
+        "Christmas",
+        "Spirituals"
+      ],
+      "packs": [
+        "christmas-easter",
+        "children"
+      ]
+    },
+    {
+      "id": "pd-god-be-with-you-till-we-meet-again",
+      "title": "God Be with You Till We Meet Again",
+      "author": "Jeremiah E. Rankin (1880)",
+      "first": "God be with you till we meet again;",
+      "tags": [
+        "Closing",
+        "Fellowship"
+      ],
+      "packs": [
+        "methodist",
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-god-rest-ye-merry-gentlemen",
+      "title": "God Rest Ye Merry, Gentlemen",
+      "author": "Traditional English carol",
+      "first": "God rest ye merry, gentlemen,",
+      "tags": [
+        "Christmas"
+      ],
+      "packs": [
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-god-will-take-care-of-you",
+      "title": "God Will Take Care of You",
+      "author": "Civilla D. Martin (1904)",
+      "first": "Be not dismayed whate'er betide,",
+      "tags": [
+        "Comfort",
+        "Faith"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-grace-greater-than-our-sin",
+      "title": "Grace Greater than Our Sin",
+      "author": "Julia H. Johnston (1911)",
+      "first": "Marvellous grace of our loving Lord,",
+      "tags": [
+        "Grace"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-great-god-of-wonders",
+      "title": "Great God of Wonders",
+      "author": "Samuel Davies (1769)",
+      "first": "Great God of wonders! All Thy ways",
+      "tags": [
+        "Praise",
+        "Grace"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian"
+      ]
+    },
+    {
+      "id": "pd-guide-me-o-thou-great-jehovah",
+      "title": "Guide Me, O Thou Great Jehovah",
+      "author": "William Williams (1745), translated by Peter Williams (1771)",
+      "first": "Guide me, O Thou great Jehovah,",
+      "tags": [
+        "Guidance",
+        "Faith"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian"
+      ]
+    },
+    {
+      "id": "pd-hail-holy-queen-enthroned-above",
+      "title": "Hail, Holy Queen Enthroned Above",
+      "author": "Salve Regina Coelitum, German (1700s), English 19th century",
+      "first": "Hail, holy Queen enthroned above,",
+      "tags": [
+        "Mary"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-hail-queen-of-heaven-the-ocean-star",
+      "title": "Hail, Queen of Heaven, the Ocean Star",
+      "author": "John Lingard (1840)",
+      "first": "Hail, Queen of heaven, the ocean star,",
+      "tags": [
+        "Mary"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-hallelujah-he-is-risen",
+      "title": "Hallelujah, He Is Risen",
+      "author": "Written for Verity by DesDag (2026)",
+      "first": "Early on the first day, while the sky was grey,",
+      "tags": [
+        "Easter"
+      ],
+      "packs": [
+        "modern"
+      ]
+    },
+    {
+      "id": "pd-hallelujah-what-a-saviour",
+      "title": "Hallelujah! What a Saviour!",
+      "author": "Philip P. Bliss (1875)",
+      "first": "\"Man of Sorrows!\" what a name",
+      "tags": [
+        "The Cross",
+        "Jesus"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-hark-the-herald-angels-sing",
+      "title": "Hark! The Herald Angels Sing",
+      "author": "Charles Wesley (1739), altered by George Whitefield (1753)",
+      "first": "Hark! the herald angels sing,",
+      "tags": [
+        "Christmas"
+      ],
+      "packs": [
+        "methodist",
+        "anglican",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-have-thine-own-way-lord",
+      "title": "Have Thine Own Way, Lord",
+      "author": "Adelaide A. Pollard (1907)",
+      "first": "Have Thine own way, Lord!",
+      "tags": [
+        "Consecration",
+        "Prayer"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-he-hideth-my-soul",
+      "title": "He Hideth My Soul",
+      "author": "Fanny Crosby (1890)",
+      "first": "A wonderful Saviour is Jesus my Lord,",
+      "tags": [
+        "Comfort",
+        "Praise"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-he-keeps-me-singing",
+      "title": "He Keeps Me Singing",
+      "author": "Luther B. Bridgers (1910)",
+      "first": "There's within my heart a melody;",
+      "tags": [
+        "Joy",
+        "Testimony"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-he-leadeth-me",
+      "title": "He Leadeth Me",
+      "author": "Joseph H. Gilmore (1862)",
+      "first": "He leadeth me, O blessed thought!",
+      "tags": [
+        "Faith",
+        "Guidance"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-he-lifted-me",
+      "title": "He Lifted Me",
+      "author": "Charles H. Gabriel (1905)",
+      "first": "In loving kindness Jesus came,",
+      "tags": [
+        "Salvation",
+        "Testimony"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-here-o-my-lord-i-see-thee-face-to-face",
+      "title": "Here, O My Lord, I See Thee Face to Face",
+      "author": "Horatius Bonar (1855)",
+      "first": "Here, O my Lord, I see Thee face to face;",
+      "tags": [
+        "Communion"
+      ],
+      "packs": [
+        "presbyterian"
+      ]
+    },
+    {
+      "id": "pd-hiding-in-thee",
+      "title": "Hiding in Thee",
+      "author": "William O. Cushing (1876)",
+      "first": "O safe to the Rock that is higher than I,",
+      "tags": [
+        "Comfort",
+        "Faith"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-higher-ground",
+      "title": "Higher Ground",
+      "author": "Johnson Oatman Jr. (1898)",
+      "first": "I'm pressing on the upward way,",
+      "tags": [
+        "Holiness",
+        "Faith"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-his-eye-is-on-the-sparrow",
+      "title": "His Eye Is on the Sparrow",
+      "author": "Civilla D. Martin (1905)",
+      "first": "Why should I feel discouraged,",
+      "tags": [
+        "Comfort",
+        "Joy"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-holy-ghost-with-light-divine",
+      "title": "Holy Ghost, with Light Divine",
+      "author": "Andrew Reed (1817)",
+      "first": "Holy Ghost, with light divine,",
+      "tags": [
+        "Holy Spirit"
+      ],
+      "packs": [
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-holy-god-we-praise-thy-name",
+      "title": "Holy God, We Praise Thy Name",
+      "author": "Ignaz Franz (1771), translated by Clarence A. Walworth (1858)",
+      "first": "Holy God, we praise Thy name;",
+      "tags": [
+        "Praise",
+        "Trinity"
+      ],
+      "packs": [
+        "catholic",
+        "lutheran"
+      ]
+    },
+    {
+      "id": "pd-holy-spirit-faithful-guide",
+      "title": "Holy Spirit, Faithful Guide",
+      "author": "Marcus M. Wells (1858)",
+      "first": "Holy Spirit, faithful guide,",
+      "tags": [
+        "Holy Spirit",
+        "Guidance"
+      ],
+      "packs": [
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-holy-spirit-fill-this-place",
+      "title": "Holy Spirit, Fill This Place",
+      "author": "Written for Verity by DesDag (2026)",
+      "first": "Like the wind upon the water,",
+      "tags": [
+        "Holy Spirit"
+      ],
+      "packs": [
+        "modern"
+      ]
+    },
+    {
+      "id": "pd-holy-holy-holy",
+      "title": "Holy, Holy, Holy",
+      "author": "Reginald Heber (1826)",
+      "first": "Holy, holy, holy! Lord God Almighty!",
+      "tags": [
+        "Praise",
+        "Trinity"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-how-firm-a-foundation",
+      "title": "How Firm a Foundation",
+      "author": "\"K\" in John Rippon's Selection (1787)",
+      "first": "How firm a foundation, ye saints of the Lord,",
+      "tags": [
+        "Faith",
+        "Promises"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian",
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-i-am-thine-o-lord",
+      "title": "I Am Thine, O Lord",
+      "author": "Fanny Crosby (1875)",
+      "first": "I am Thine, O Lord, I have heard Thy voice,",
+      "tags": [
+        "Consecration",
+        "Prayer"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-i-know-whom-i-have-believed",
+      "title": "I Know Whom I Have Believed",
+      "author": "Daniel W. Whittle (1883)",
+      "first": "I know not why God's wondrous grace",
+      "tags": [
+        "Faith",
+        "Testimony"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-i-love-to-tell-the-story",
+      "title": "I Love to Tell the Story",
+      "author": "A. Katherine Hankey (1866)",
+      "first": "I love to tell the story",
+      "tags": [
+        "Testimony",
+        "Mission"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-i-need-thee-every-hour",
+      "title": "I Need Thee Every Hour",
+      "author": "Annie S. Hawks (1872), refrain by Robert Lowry",
+      "first": "I need Thee every hour,",
+      "tags": [
+        "Prayer"
+      ],
+      "packs": [
+        "methodist",
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-i-sing-the-mighty-power-of-god",
+      "title": "I Sing the Mighty Power of God",
+      "author": "Isaac Watts (1715)",
+      "first": "I sing the mighty power of God,",
+      "tags": [
+        "Praise",
+        "Creation",
+        "Children"
+      ],
+      "packs": [
+        "methodist",
+        "children"
+      ]
+    },
+    {
+      "id": "pd-i-surrender-all",
+      "title": "I Surrender All",
+      "author": "Judson W. Van DeVenter (1896)",
+      "first": "All to Jesus I surrender,",
+      "tags": [
+        "Consecration",
+        "Invitation"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-i-will-sing-of-my-redeemer",
+      "title": "I Will Sing of My Redeemer",
+      "author": "Philip P. Bliss (1876)",
+      "first": "I will sing of my Redeemer",
+      "tags": [
+        "Salvation",
+        "Praise"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-immortal-invisible-god-only-wise",
+      "title": "Immortal, Invisible, God Only Wise",
+      "author": "Walter Chalmers Smith (1867)",
+      "first": "Immortal, invisible, God only wise,",
+      "tags": [
+        "Praise"
+      ],
+      "packs": [
+        "presbyterian",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-in-the-garden",
+      "title": "In the Garden",
+      "author": "C. Austin Miles (1912)",
+      "first": "I come to the garden alone,",
+      "tags": [
+        "Devotion"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-is-your-all-on-the-altar",
+      "title": "Is Your All on the Altar?",
+      "author": "Elisha A. Hoffman (1900)",
+      "first": "You have longed for sweet peace,",
+      "tags": [
+        "Consecration"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-it-came-upon-the-midnight-clear",
+      "title": "It Came upon the Midnight Clear",
+      "author": "Edmund H. Sears (1849)",
+      "first": "It came upon the midnight clear,",
+      "tags": [
+        "Christmas"
+      ],
+      "packs": [
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-it-is-well-with-my-soul",
+      "title": "It Is Well with My Soul",
+      "author": "Horatio G. Spafford (1873)",
+      "first": "When peace like a river attendeth my way,",
+      "tags": [
+        "Faith",
+        "Comfort"
+      ],
+      "packs": [
+        "methodist",
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-jerusalem-the-golden",
+      "title": "Jerusalem the Golden",
+      "author": "Bernard of Cluny (12th century), translated by John M. Neale (1858)",
+      "first": "Jerusalem the golden,",
+      "tags": [
+        "Heaven"
+      ],
+      "packs": [
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-jesus-is-all-the-world-to-me",
+      "title": "Jesus Is All the World to Me",
+      "author": "Will L. Thompson (1904)",
+      "first": "Jesus is all the world to me,",
+      "tags": [
+        "Jesus",
+        "Devotion"
+      ],
+      "packs": [
+        "gospel",
+        "children"
+      ]
+    },
+    {
+      "id": "pd-jesus-loves-me",
+      "title": "Jesus Loves Me",
+      "author": "Anna B. Warner (1860), refrain by William B. Bradbury (1862)",
+      "first": "Jesus loves me! this I know,",
+      "tags": [
+        "Children"
+      ],
+      "packs": [
+        "children"
+      ]
+    },
+    {
+      "id": "pd-jesus-paid-it-all",
+      "title": "Jesus Paid It All",
+      "author": "Elvina M. Hall (1865)",
+      "first": "I hear the Saviour say,",
+      "tags": [
+        "The Cross",
+        "Grace"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-jesus-saves",
+      "title": "Jesus Saves!",
+      "author": "Priscilla J. Owens (1882)",
+      "first": "We have heard the joyful sound:",
+      "tags": [
+        "Mission"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-jesus-shall-reign",
+      "title": "Jesus Shall Reign",
+      "author": "Isaac Watts (1719)",
+      "first": "Jesus shall reign where'er the sun",
+      "tags": [
+        "Praise",
+        "Mission"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian"
+      ]
+    },
+    {
+      "id": "pd-jesus-lover-of-my-soul",
+      "title": "Jesus, Lover of My Soul",
+      "author": "Charles Wesley (1740)",
+      "first": "Jesus, lover of my soul,",
+      "tags": [
+        "Comfort",
+        "Prayer"
+      ],
+      "packs": [
+        "methodist",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-jesus-my-lord-my-god-my-all",
+      "title": "Jesus, My Lord, My God, My All",
+      "author": "Frederick W. Faber (1849)",
+      "first": "Jesus, my Lord, my God, my all,",
+      "tags": [
+        "Communion",
+        "Devotion"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-jesus-priceless-treasure",
+      "title": "Jesus, Priceless Treasure",
+      "author": "Johann Franck (1653), translated by Catherine Winkworth (1863)",
+      "first": "Jesus, priceless treasure,",
+      "tags": [
+        "Devotion"
+      ],
+      "packs": [
+        "lutheran"
+      ]
+    },
+    {
+      "id": "pd-jesus-the-very-thought-of-thee",
+      "title": "Jesus, the Very Thought of Thee",
+      "author": "Attributed to Bernard of Clairvaux (12th century), translated by Edward Caswall (1849)",
+      "first": "Jesus, the very thought of Thee",
+      "tags": [
+        "Devotion",
+        "Jesus"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-joy-to-the-world",
+      "title": "Joy to the World",
+      "author": "Isaac Watts (1719)",
+      "first": "Joy to the world! the Lord is come;",
+      "tags": [
+        "Christmas",
+        "Praise"
+      ],
+      "packs": [
+        "methodist",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-joyful-joyful-we-adore-thee",
+      "title": "Joyful, Joyful, We Adore Thee",
+      "author": "Henry van Dyke (1907)",
+      "first": "Joyful, joyful, we adore Thee,",
+      "tags": [
+        "Praise"
+      ],
+      "packs": [
+        "presbyterian"
+      ]
+    },
+    {
+      "id": "pd-just-as-i-am",
+      "title": "Just As I Am",
+      "author": "Charlotte Elliott (1835)",
+      "first": "Just as I am, without one plea,",
+      "tags": [
+        "Invitation"
+      ],
+      "packs": [
+        "methodist",
+        "anglican",
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-lead-on-o-king-eternal",
+      "title": "Lead On, O King Eternal",
+      "author": "Ernest W. Shurtleff (1887)",
+      "first": "Lead on, O King eternal,",
+      "tags": [
+        "Victory",
+        "Guidance"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian"
+      ]
+    },
+    {
+      "id": "pd-lead-kindly-light",
+      "title": "Lead, Kindly Light",
+      "author": "John Henry Newman (1833)",
+      "first": "Lead, kindly Light, amid the encircling gloom,",
+      "tags": [
+        "Guidance"
+      ],
+      "packs": [
+        "catholic",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-leaning-on-the-everlasting-arms",
+      "title": "Leaning on the Everlasting Arms",
+      "author": "Elisha A. Hoffman and Anthony J. Showalter (1887)",
+      "first": "What a fellowship, what a joy divine,",
+      "tags": [
+        "Faith",
+        "Comfort"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-lift-up-your-heads-ye-mighty-gates",
+      "title": "Lift Up Your Heads, Ye Mighty Gates",
+      "author": "Georg Weissel (1642), translated by Catherine Winkworth (1855)",
+      "first": "Lift up your heads, ye mighty gates;",
+      "tags": [
+        "Advent"
+      ],
+      "packs": [
+        "lutheran",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-light-of-the-city",
+      "title": "Light of the City",
+      "author": "Written for Verity by DesDag (2026)",
+      "first": "We are a lamp You lit in the darkness,",
+      "tags": [
+        "Mission"
+      ],
+      "packs": [
+        "modern"
+      ]
+    },
+    {
+      "id": "pd-like-a-river-glorious",
+      "title": "Like a River Glorious",
+      "author": "Frances R. Havergal (1876)",
+      "first": "Like a river glorious",
+      "tags": [
+        "Peace",
+        "Faith"
+      ],
+      "packs": [
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-love-divine-all-loves-excelling",
+      "title": "Love Divine, All Loves Excelling",
+      "author": "Charles Wesley (1747)",
+      "first": "Love divine, all loves excelling,",
+      "tags": [
+        "Praise",
+        "Holiness"
+      ],
+      "packs": [
+        "methodist",
+        "anglican",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-love-lifted-me",
+      "title": "Love Lifted Me",
+      "author": "James Rowe (1912)",
+      "first": "I was sinking deep in sin,",
+      "tags": [
+        "Salvation",
+        "Testimony"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-majestic-sweetness-sits-enthroned",
+      "title": "Majestic Sweetness Sits Enthroned",
+      "author": "Samuel Stennett (1787)",
+      "first": "Majestic sweetness sits enthroned",
+      "tags": [
+        "Praise",
+        "Jesus"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-more-love-to-thee-o-christ",
+      "title": "More Love to Thee, O Christ",
+      "author": "Elizabeth P. Prentiss (1856)",
+      "first": "More love to Thee, O Christ,",
+      "tags": [
+        "Prayer",
+        "Devotion"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-morning-mercies",
+      "title": "Morning Mercies",
+      "author": "Written for Verity by DesDag (2026)",
+      "first": "The sun is up and You were here before it,",
+      "tags": [
+        "Faithfulness"
+      ],
+      "packs": [
+        "modern"
+      ]
+    },
+    {
+      "id": "pd-my-faith-looks-up-to-thee",
+      "title": "My Faith Looks Up to Thee",
+      "author": "Ray Palmer (1830)",
+      "first": "My faith looks up to Thee,",
+      "tags": [
+        "Faith",
+        "Prayer"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-my-hope-is-built-on-nothing-less",
+      "title": "My Hope Is Built on Nothing Less",
+      "author": "Edward Mote (1834)",
+      "first": "My hope is built on nothing less",
+      "tags": [
+        "Faith"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-my-jesus-i-love-thee",
+      "title": "My Jesus, I Love Thee",
+      "author": "William R. Featherston (1864)",
+      "first": "My Jesus, I love Thee, I know Thou art mine;",
+      "tags": [
+        "Devotion",
+        "Jesus"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-near-the-cross",
+      "title": "Near the Cross",
+      "author": "Fanny Crosby (1869)",
+      "first": "Jesus, keep me near the cross;",
+      "tags": [
+        "The Cross",
+        "Prayer"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-nearer-my-god-to-thee",
+      "title": "Nearer, My God, to Thee",
+      "author": "Sarah F. Adams (1841)",
+      "first": "Nearer, my God, to Thee,",
+      "tags": [
+        "Prayer",
+        "Comfort"
+      ],
+      "packs": [
+        "methodist"
+      ]
+    },
+    {
+      "id": "pd-no-not-one",
+      "title": "No, Not One!",
+      "author": "Johnson Oatman Jr. (1895)",
+      "first": "There's not a friend like the lowly Jesus:",
+      "tags": [
+        "Jesus",
+        "Comfort"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-nothing-but-the-blood",
+      "title": "Nothing but the Blood",
+      "author": "Robert Lowry (1876)",
+      "first": "What can wash away my sin?",
+      "tags": [
+        "The Cross",
+        "Salvation"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-now-thank-we-all-our-god",
+      "title": "Now Thank We All Our God",
+      "author": "Martin Rinkart (1636), translated by Catherine Winkworth (1858)",
+      "first": "Now thank we all our God,",
+      "tags": [
+        "Thanksgiving"
+      ],
+      "packs": [
+        "presbyterian",
+        "lutheran"
+      ]
+    },
+    {
+      "id": "pd-o-come-all-ye-faithful",
+      "title": "O Come, All Ye Faithful",
+      "author": "John F. Wade (1751), translated by Frederick Oakeley (1841)",
+      "first": "O come, all ye faithful, joyful and triumphant,",
+      "tags": [
+        "Christmas"
+      ],
+      "packs": [
+        "catholic",
+        "anglican",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-o-come-o-come-emmanuel",
+      "title": "O Come, O Come, Emmanuel",
+      "author": "Latin, 12th century; translated by John M. Neale (1851)",
+      "first": "O come, O come, Emmanuel,",
+      "tags": [
+        "Advent"
+      ],
+      "packs": [
+        "catholic",
+        "lutheran",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-o-for-a-thousand-tongues-to-sing",
+      "title": "O for a Thousand Tongues to Sing",
+      "author": "Charles Wesley (1739)",
+      "first": "O for a thousand tongues to sing",
+      "tags": [
+        "Praise",
+        "Jesus"
+      ],
+      "packs": [
+        "methodist"
+      ]
+    },
+    {
+      "id": "pd-o-god-our-help-in-ages-past",
+      "title": "O God, Our Help in Ages Past",
+      "author": "Isaac Watts (1719)",
+      "first": "O God, our help in ages past,",
+      "tags": [
+        "Faith",
+        "New Year"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian"
+      ]
+    },
+    {
+      "id": "pd-o-holy-night",
+      "title": "O Holy Night",
+      "author": "Placide Cappeau (1847), translated by John S. Dwight (1855)",
+      "first": "O holy night! The stars are brightly shining;",
+      "tags": [
+        "Christmas"
+      ],
+      "packs": [
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-o-little-town-of-bethlehem",
+      "title": "O Little Town of Bethlehem",
+      "author": "Phillips Brooks (1868)",
+      "first": "O little town of Bethlehem,",
+      "tags": [
+        "Christmas"
+      ],
+      "packs": [
+        "anglican",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-o-love-that-wilt-not-let-me-go",
+      "title": "O Love That Wilt Not Let Me Go",
+      "author": "George Matheson (1882)",
+      "first": "O Love that wilt not let me go,",
+      "tags": [
+        "Comfort",
+        "Devotion"
+      ],
+      "packs": [
+        "presbyterian"
+      ]
+    },
+    {
+      "id": "pd-o-sacred-head-now-wounded",
+      "title": "O Sacred Head, Now Wounded",
+      "author": "Attributed to Bernard of Clairvaux (12th century), translated by James W. Alexander (1830)",
+      "first": "O sacred Head, now wounded,",
+      "tags": [
+        "The Cross",
+        "Lent"
+      ],
+      "packs": [
+        "catholic",
+        "anglican",
+        "lutheran",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-o-salutaris-hostia",
+      "title": "O Salutaris Hostia",
+      "author": "Thomas Aquinas (13th century)",
+      "first": "O salutaris Hostia,",
+      "tags": [
+        "Latin",
+        "Communion"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-o-sons-and-daughters-let-us-sing",
+      "title": "O Sons and Daughters, Let Us Sing",
+      "author": "Jean Tisserand (15th century), translated by John M. Neale (1851)",
+      "first": "Alleluia! Alleluia! Alleluia!",
+      "tags": [
+        "Easter"
+      ],
+      "packs": [
+        "catholic",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-o-worship-the-king",
+      "title": "O Worship the King",
+      "author": "Robert Grant (1833)",
+      "first": "O worship the King, all glorious above,",
+      "tags": [
+        "Praise",
+        "Creation"
+      ],
+      "packs": [
+        "presbyterian",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-of-the-fathers-love-begotten",
+      "title": "Of the Father's Love Begotten",
+      "author": "Aurelius Prudentius (4th century), translated by John M. Neale (1854) and Henry W. Baker (1859)",
+      "first": "Of the Father's love begotten,",
+      "tags": [
+        "Christmas",
+        "Jesus"
+      ],
+      "packs": [
+        "catholic",
+        "lutheran",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-one-body-one-song",
+      "title": "One Body, One Song",
+      "author": "Written for Verity by DesDag (2026)",
+      "first": "From every tribe and every tongue,",
+      "tags": [
+        "The Church",
+        "Communion"
+      ],
+      "packs": [
+        "modern"
+      ]
+    },
+    {
+      "id": "pd-onward-christian-soldiers",
+      "title": "Onward, Christian Soldiers",
+      "author": "Sabine Baring-Gould (1865)",
+      "first": "Onward, Christian soldiers,",
+      "tags": [
+        "Church",
+        "Victory"
+      ],
+      "packs": [
+        "methodist",
+        "anglican",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-panis-angelicus",
+      "title": "Panis Angelicus",
+      "author": "Thomas Aquinas (13th century)",
+      "first": "Panis angelicus",
+      "tags": [
+        "Latin",
+        "Communion"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-pass-me-not-o-gentle-saviour",
+      "title": "Pass Me Not, O Gentle Saviour",
+      "author": "Fanny Crosby (1868)",
+      "first": "Pass me not, O gentle Saviour,",
+      "tags": [
+        "Invitation",
+        "Prayer"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-pentecostal-power",
+      "title": "Pentecostal Power",
+      "author": "Charles H. Gabriel (1912)",
+      "first": "Lord, as of old at Pentecost",
+      "tags": [
+        "Holy Spirit",
+        "Revival"
+      ],
+      "packs": [
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-praise-him-praise-him",
+      "title": "Praise Him! Praise Him!",
+      "author": "Fanny Crosby (1869)",
+      "first": "Praise Him! Praise Him! Jesus, our blessed Redeemer!",
+      "tags": [
+        "Praise",
+        "Jesus"
+      ],
+      "packs": [
+        "gospel",
+        "children"
+      ]
+    },
+    {
+      "id": "pd-praise-to-the-holiest-in-the-height",
+      "title": "Praise to the Holiest in the Height",
+      "author": "John Henry Newman (1865)",
+      "first": "Praise to the Holiest in the height,",
+      "tags": [
+        "Praise",
+        "Jesus"
+      ],
+      "packs": [
+        "catholic",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-praise-to-the-lord-the-almighty",
+      "title": "Praise to the Lord, the Almighty",
+      "author": "Joachim Neander (1680), translated by Catherine Winkworth (1863)",
+      "first": "Praise to the Lord, the Almighty, the King of creation!",
+      "tags": [
+        "Praise"
+      ],
+      "packs": [
+        "lutheran"
+      ]
+    },
+    {
+      "id": "pd-praise-my-soul-the-king-of-heaven",
+      "title": "Praise, My Soul, the King of Heaven",
+      "author": "Henry F. Lyte (1834)",
+      "first": "Praise, my soul, the King of heaven;",
+      "tags": [
+        "Praise"
+      ],
+      "packs": [
+        "presbyterian",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-redeemed-how-i-love-to-proclaim-it",
+      "title": "Redeemed, How I Love to Proclaim It",
+      "author": "Fanny Crosby (1882)",
+      "first": "Redeemed, how I love to proclaim it!",
+      "tags": [
+        "Salvation",
+        "Testimony"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-regina-caeli",
+      "title": "Regina Caeli",
+      "author": "12th century",
+      "first": "Regina caeli, laetare, alleluia:",
+      "tags": [
+        "Latin",
+        "Mary",
+        "Easter"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-rejoice-the-lord-is-king",
+      "title": "Rejoice, the Lord Is King",
+      "author": "Charles Wesley (1744)",
+      "first": "Rejoice, the Lord is King!",
+      "tags": [
+        "Praise",
+        "Jesus"
+      ],
+      "packs": [
+        "methodist"
+      ]
+    },
+    {
+      "id": "pd-rescue-the-perishing",
+      "title": "Rescue the Perishing",
+      "author": "Fanny Crosby (1869)",
+      "first": "Rescue the perishing, care for the dying,",
+      "tags": [
+        "Mission"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-revive-us-again",
+      "title": "Revive Us Again",
+      "author": "William P. Mackay (1863)",
+      "first": "We praise Thee, O God, for the Son of Thy love,",
+      "tags": [
+        "Revival",
+        "Praise"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-rock-of-ages",
+      "title": "Rock of Ages",
+      "author": "Augustus M. Toplady (1776)",
+      "first": "Rock of Ages, cleft for me,",
+      "tags": [
+        "The Cross",
+        "Salvation"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-salve-regina",
+      "title": "Salve Regina",
+      "author": "11th century",
+      "first": "Salve, Regina, Mater misericordiae,",
+      "tags": [
+        "Latin",
+        "Mary"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-saviour-again-to-thy-dear-name-we-raise",
+      "title": "Saviour, Again to Thy Dear Name We Raise",
+      "author": "John Ellerton (1866)",
+      "first": "Saviour, again to Thy dear name we raise",
+      "tags": [
+        "Closing",
+        "Evening"
+      ],
+      "packs": [
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-saviour-like-a-shepherd-lead-us",
+      "title": "Saviour, Like a Shepherd Lead Us",
+      "author": "Attributed to Dorothy A. Thrupp (1836)",
+      "first": "Saviour, like a shepherd lead us,",
+      "tags": [
+        "Guidance",
+        "Children"
+      ],
+      "packs": [
+        "children"
+      ]
+    },
+    {
+      "id": "pd-send-me",
+      "title": "Send Me",
+      "author": "Written for Verity by DesDag (2026)",
+      "first": "I heard the call above the noise,",
+      "tags": [
+        "Consecration",
+        "Mission"
+      ],
+      "packs": [
+        "modern"
+      ]
+    },
+    {
+      "id": "pd-send-the-light",
+      "title": "Send the Light",
+      "author": "Charles H. Gabriel (1890)",
+      "first": "There's a call comes ringing o'er the restless wave,",
+      "tags": [
+        "Mission"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-showers-of-blessing",
+      "title": "Showers of Blessing",
+      "author": "Daniel W. Whittle (1883)",
+      "first": "\"There shall be showers of blessing\":",
+      "tags": [
+        "Revival",
+        "Prayer"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-silent-night",
+      "title": "Silent Night",
+      "author": "Joseph Mohr (1818), translated by John F. Young (1859)",
+      "first": "Silent night, holy night,",
+      "tags": [
+        "Christmas"
+      ],
+      "packs": [
+        "catholic",
+        "lutheran",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-since-jesus-came-into-my-heart",
+      "title": "Since Jesus Came into My Heart",
+      "author": "Rufus H. McDaniel (1914)",
+      "first": "What a wonderful change in my life has been wrought",
+      "tags": [
+        "Testimony",
+        "Joy"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-softly-and-tenderly",
+      "title": "Softly and Tenderly",
+      "author": "Will L. Thompson (1880)",
+      "first": "Softly and tenderly Jesus is calling,",
+      "tags": [
+        "Invitation"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-soldiers-of-christ-arise",
+      "title": "Soldiers of Christ, Arise",
+      "author": "Charles Wesley (1749)",
+      "first": "Soldiers of Christ, arise,",
+      "tags": [
+        "Victory"
+      ],
+      "packs": [
+        "methodist"
+      ]
+    },
+    {
+      "id": "pd-soul-of-my-saviour",
+      "title": "Soul of My Saviour",
+      "author": "Anima Christi (14th century), English 19th century",
+      "first": "Soul of my Saviour, sanctify my breast;",
+      "tags": [
+        "Communion",
+        "Prayer"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-spirit-of-god-descend-upon-my-heart",
+      "title": "Spirit of God, Descend upon My Heart",
+      "author": "George Croly (1854)",
+      "first": "Spirit of God, descend upon my heart;",
+      "tags": [
+        "Holy Spirit"
+      ],
+      "packs": [
+        "anglican",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-stand-up-stand-up-for-jesus",
+      "title": "Stand Up, Stand Up for Jesus",
+      "author": "George Duffield Jr. (1858)",
+      "first": "Stand up, stand up for Jesus,",
+      "tags": [
+        "Victory",
+        "Consecration"
+      ],
+      "packs": [
+        "methodist"
+      ]
+    },
+    {
+      "id": "pd-standing-on-the-promises",
+      "title": "Standing on the Promises",
+      "author": "R. Kelso Carter (1886)",
+      "first": "Standing on the promises of Christ my King,",
+      "tags": [
+        "Faith",
+        "Promises"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-strong-tower",
+      "title": "Strong Tower",
+      "author": "Written for Verity by DesDag (2026)",
+      "first": "When the battle's at my door,",
+      "tags": [
+        "Faith",
+        "Psalms"
+      ],
+      "packs": [
+        "modern"
+      ]
+    },
+    {
+      "id": "pd-sunshine-in-my-soul",
+      "title": "Sunshine in My Soul",
+      "author": "Eliza E. Hewitt (1887)",
+      "first": "There is sunshine in my soul today,",
+      "tags": [
+        "Joy"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-sweet-hour-of-prayer",
+      "title": "Sweet Hour of Prayer",
+      "author": "William W. Walford (1845)",
+      "first": "Sweet hour of prayer! sweet hour of prayer!",
+      "tags": [
+        "Prayer"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-sweet-sacrament-divine",
+      "title": "Sweet Sacrament Divine",
+      "author": "Francis Stanfield (1898)",
+      "first": "Sweet Sacrament divine,",
+      "tags": [
+        "Communion"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-take-my-life-and-let-it-be",
+      "title": "Take My Life and Let It Be",
+      "author": "Frances R. Havergal (1874)",
+      "first": "Take my life, and let it be",
+      "tags": [
+        "Consecration"
+      ],
+      "packs": [
+        "methodist",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-take-time-to-be-holy",
+      "title": "Take Time to Be Holy",
+      "author": "William D. Longstaff (1882)",
+      "first": "Take time to be holy,",
+      "tags": [
+        "Holiness",
+        "Devotion"
+      ],
+      "packs": [
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-tantum-ergo",
+      "title": "Tantum Ergo",
+      "author": "Thomas Aquinas (13th century)",
+      "first": "Tantum ergo Sacramentum",
+      "tags": [
+        "Latin",
+        "Communion"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-tell-me-the-old-old-story",
+      "title": "Tell Me the Old, Old Story",
+      "author": "A. Katherine Hankey (1866)",
+      "first": "Tell me the old, old story",
+      "tags": [
+        "Scripture",
+        "Jesus"
+      ],
+      "packs": [
+        "gospel",
+        "children"
+      ]
+    },
+    {
+      "id": "pd-the-churchs-one-foundation",
+      "title": "The Church's One Foundation",
+      "author": "Samuel J. Stone (1866)",
+      "first": "The church's one foundation",
+      "tags": [
+        "Church"
+      ],
+      "packs": [
+        "presbyterian",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-the-comforter-has-come",
+      "title": "The Comforter Has Come",
+      "author": "Frank Bottome (1890)",
+      "first": "O spread the tidings 'round, wherever man is found,",
+      "tags": [
+        "Holy Spirit"
+      ],
+      "packs": [
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-the-day-thou-gavest-lord-is-ended",
+      "title": "The Day Thou Gavest, Lord, Is Ended",
+      "author": "John Ellerton (1870)",
+      "first": "The day Thou gavest, Lord, is ended,",
+      "tags": [
+        "Evening",
+        "Closing"
+      ],
+      "packs": [
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-the-doxology",
+      "title": "The Doxology",
+      "author": "Thomas Ken (1674)",
+      "first": "Praise God, from whom all blessings flow;",
+      "tags": [
+        "Service music",
+        "Praise"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian",
+        "anglican",
+        "lutheran",
+        "children"
+      ]
+    },
+    {
+      "id": "pd-the-first-noel",
+      "title": "The First Noel",
+      "author": "Traditional English carol (published 1823)",
+      "first": "The first Noel the angel did say",
+      "tags": [
+        "Christmas"
+      ],
+      "packs": [
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-the-king-of-love-my-shepherd-is",
+      "title": "The King of Love My Shepherd Is",
+      "author": "Henry W. Baker (1868)",
+      "first": "The King of love my Shepherd is,",
+      "tags": [
+        "Psalms"
+      ],
+      "packs": [
+        "presbyterian",
+        "anglican"
+      ]
+    },
+    {
+      "id": "pd-the-lords-my-shepherd",
+      "title": "The Lord's My Shepherd",
+      "author": "Psalm 23, Scottish Psalter (1650)",
+      "first": "The Lord's my shepherd, I'll not want;",
+      "tags": [
+        "Psalms",
+        "Comfort"
+      ],
+      "packs": [
+        "presbyterian"
+      ]
+    },
+    {
+      "id": "pd-there-is-a-fountain",
+      "title": "There Is a Fountain",
+      "author": "William Cowper (1772)",
+      "first": "There is a fountain filled with blood",
+      "tags": [
+        "The Cross",
+        "Salvation"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian"
+      ]
+    },
+    {
+      "id": "pd-there-is-a-green-hill-far-away",
+      "title": "There Is a Green Hill Far Away",
+      "author": "Cecil Frances Alexander (1848)",
+      "first": "There is a green hill far away,",
+      "tags": [
+        "The Cross",
+        "Lent",
+        "Children"
+      ],
+      "packs": [
+        "anglican",
+        "christmas-easter",
+        "children"
+      ]
+    },
+    {
+      "id": "pd-there-is-power-in-the-blood",
+      "title": "There Is Power in the Blood",
+      "author": "Lewis E. Jones (1899)",
+      "first": "Would you be free from the burden of sin?",
+      "tags": [
+        "The Cross",
+        "Salvation"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-theres-a-wideness-in-gods-mercy",
+      "title": "There's a Wideness in God's Mercy",
+      "author": "Frederick W. Faber (1854)",
+      "first": "There's a wideness in God's mercy,",
+      "tags": [
+        "Grace"
+      ],
+      "packs": [
+        "catholic"
+      ]
+    },
+    {
+      "id": "pd-thine-be-the-glory",
+      "title": "Thine Be the Glory",
+      "author": "Edmond L. Budry (1884), translated by Richard B. Hoyle (1923)",
+      "first": "Thine be the glory, risen, conquering Son;",
+      "tags": [
+        "Easter"
+      ],
+      "packs": [
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-this-is-my-fathers-world",
+      "title": "This Is My Father's World",
+      "author": "Maltbie D. Babcock (1901)",
+      "first": "This is my Father's world,",
+      "tags": [
+        "Praise",
+        "Creation"
+      ],
+      "packs": [
+        "presbyterian",
+        "children"
+      ]
+    },
+    {
+      "id": "pd-to-god-be-the-glory",
+      "title": "To God Be the Glory",
+      "author": "Fanny Crosby (1875)",
+      "first": "To God be the glory, great things He hath done;",
+      "tags": [
+        "Praise"
+      ],
+      "packs": [
+        "methodist",
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-trust-and-obey",
+      "title": "Trust and Obey",
+      "author": "John H. Sammis (1887)",
+      "first": "When we walk with the Lord",
+      "tags": [
+        "Faith",
+        "Obedience"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-under-his-wings",
+      "title": "Under His Wings",
+      "author": "William O. Cushing (1896)",
+      "first": "Under His wings I am safely abiding,",
+      "tags": [
+        "Comfort"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-wake-awake-for-night-is-flying",
+      "title": "Wake, Awake, for Night Is Flying",
+      "author": "Philipp Nicolai (1599), translated by Catherine Winkworth (1858)",
+      "first": "Wake, awake, for night is flying;",
+      "tags": [
+        "Advent"
+      ],
+      "packs": [
+        "lutheran",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-we-gather-together",
+      "title": "We Gather Together",
+      "author": "Dutch hymn (1626), translated by Theodore Baker (1894)",
+      "first": "We gather together to ask the Lord's blessing;",
+      "tags": [
+        "Thanksgiving"
+      ],
+      "packs": [
+        "lutheran"
+      ]
+    },
+    {
+      "id": "pd-we-have-an-anchor",
+      "title": "We Have an Anchor",
+      "author": "Priscilla J. Owens (1882)",
+      "first": "Will your anchor hold in the storms of life,",
+      "tags": [
+        "Faith",
+        "Comfort"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-we-three-kings",
+      "title": "We Three Kings",
+      "author": "John H. Hopkins Jr. (1857)",
+      "first": "We three kings of Orient are;",
+      "tags": [
+        "Christmas",
+        "Epiphany"
+      ],
+      "packs": [
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-what-a-friend-we-have-in-jesus",
+      "title": "What a Friend We Have in Jesus",
+      "author": "Joseph M. Scriven (1855)",
+      "first": "What a friend we have in Jesus,",
+      "tags": [
+        "Prayer",
+        "Comfort"
+      ],
+      "packs": [
+        "methodist",
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-what-child-is-this",
+      "title": "What Child Is This?",
+      "author": "William C. Dix (1865)",
+      "first": "What Child is this, who, laid to rest,",
+      "tags": [
+        "Christmas"
+      ],
+      "packs": [
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-when-i-survey-the-wondrous-cross",
+      "title": "When I Survey the Wondrous Cross",
+      "author": "Isaac Watts (1707)",
+      "first": "When I survey the wondrous cross",
+      "tags": [
+        "The Cross",
+        "Communion"
+      ],
+      "packs": [
+        "methodist",
+        "presbyterian",
+        "christmas-easter"
+      ]
+    },
+    {
+      "id": "pd-whiter-than-snow",
+      "title": "Whiter than Snow",
+      "author": "James Nicholson (1872)",
+      "first": "Lord Jesus, I long to be perfectly whole;",
+      "tags": [
+        "Holiness",
+        "Prayer"
+      ],
+      "packs": [
+        "gospel",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "pd-wonderful-words-of-life",
+      "title": "Wonderful Words of Life",
+      "author": "Philip P. Bliss (1874)",
+      "first": "Sing them over again to me,",
+      "tags": [
+        "The Word"
+      ],
+      "packs": [
+        "gospel"
+      ]
+    },
+    {
+      "id": "pd-you-carried-me",
+      "title": "You Carried Me",
+      "author": "Written for Verity by DesDag (2026)",
+      "first": "I remember every valley,",
+      "tags": [
+        "Testimony"
+      ],
+      "packs": [
+        "modern"
+      ]
+    },
+    {
+      "id": "pd-your-word-is-a-lamp",
+      "title": "Your Word Is a Lamp",
+      "author": "Written for Verity by DesDag (2026)",
+      "first": "When the road is long and I cannot see,",
+      "tags": [
+        "The Word"
+      ],
+      "packs": [
+        "modern"
+      ]
     }
   ]
 }
