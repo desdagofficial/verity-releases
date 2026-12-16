@@ -1,0 +1,151 @@
+{
+  "verity": "hymns",
+  "v": 1,
+  "made": "2026-12-16T19:53:09.775Z",
+  "packs": [
+    {
+      "id": "methodist",
+      "name": "Methodist hymns",
+      "description": "Charles Wesley and the hymns Methodists have sung for generations.",
+      "count": 42,
+      "sample": [
+        "O for a Thousand Tongues to Sing",
+        "And Can It Be",
+        "Love Divine, All Loves Excelling",
+        "Jesus, Lover of My Soul"
+      ],
+      "file": "methodist.json",
+      "size": 39868,
+      "sha256": "aca3ae7258000c721eaa44d7530f909216cab3b8528accd39fc9e0507dcf801a",
+      "version": "aca3ae725800"
+    },
+    {
+      "id": "presbyterian",
+      "name": "Presbyterian and Reformed hymns",
+      "description": "Metrical psalms, Watts, Bonar and the hymns of the Reformed churches.",
+      "count": 34,
+      "sample": [
+        "The Lord's My Shepherd",
+        "All People That on Earth Do Dwell",
+        "O God, Our Help in Ages Past",
+        "A Mighty Fortress Is Our God"
+      ],
+      "file": "presbyterian.json",
+      "size": 32005,
+      "sha256": "e13bf220b4ad7a8cbf05012161669fafd0d7ddc8311085fda2f772d6b79b2089",
+      "version": "e13bf220b4ad"
+    },
+    {
+      "id": "catholic",
+      "name": "Catholic hymns",
+      "description": "Hymns for Mass, Benediction and the feasts, with the Latin chants.",
+      "count": 30,
+      "sample": [
+        "Holy God, We Praise Thy Name",
+        "Praise to the Holiest in the Height",
+        "Soul of My Saviour",
+        "Jesus, My Lord, My God, My All"
+      ],
+      "file": "catholic.json",
+      "size": 21845,
+      "sha256": "15a662921a60785f8296a001a4698fcbdeb18e13eebb49a823f88beccc581888",
+      "version": "15a662921a60"
+    },
+    {
+      "id": "anglican",
+      "name": "Anglican hymns",
+      "description": "The great hymns of the Anglican tradition, for the whole Church year.",
+      "count": 36,
+      "sample": [
+        "For All the Saints",
+        "Glorious Things of Thee Are Spoken",
+        "Eternal Father, Strong to Save",
+        "The King of Love My Shepherd Is"
+      ],
+      "file": "anglican.json",
+      "size": 34110,
+      "sha256": "61bd87c3b94f44b063ec5c17d9823468b3037992a3810fd25ca2c244f45bf63e",
+      "version": "61bd87c3b94f"
+    },
+    {
+      "id": "lutheran",
+      "name": "Lutheran hymns",
+      "description": "Luther's hymns and the German chorales, in their classic English translations.",
+      "count": 17,
+      "sample": [
+        "A Mighty Fortress Is Our God",
+        "Now Thank We All Our God",
+        "Praise to the Lord, the Almighty",
+        "Wake, Awake, for Night Is Flying"
+      ],
+      "file": "lutheran.json",
+      "size": 15710,
+      "sha256": "c65364ab1127c1c3f101ec5feb85da5d91b811d82960530387b960a636193a16",
+      "version": "c65364ab1127"
+    },
+    {
+      "id": "gospel",
+      "name": "Baptist and gospel hymns",
+      "description": "Fanny Crosby, Bliss, Lowry and the gospel songs churches love to sing.",
+      "count": 76,
+      "sample": [
+        "To God Be the Glory",
+        "Praise Him! Praise Him!",
+        "Blessed Assurance",
+        "Redeemed, How I Love to Proclaim It"
+      ],
+      "file": "gospel.json",
+      "size": 72268,
+      "sha256": "b39b3652cb65652d0a09066a6cf1c2efac3c5bc8e557c8c2afc8821010adb6ef",
+      "version": "b39b3652cb65"
+    },
+    {
+      "id": "pentecostal",
+      "name": "Pentecostal and holiness hymns",
+      "description": "Hymns of the Holy Spirit, revival and the holy life.",
+      "count": 28,
+      "sample": [
+        "The Comforter Has Come",
+        "Pentecostal Power",
+        "Fill Me Now",
+        "Holy Ghost, with Light Divine"
+      ],
+      "file": "pentecostal.json",
+      "size": 27044,
+      "sha256": "43b2df858490d08e90047212b4220814a25d47c2bf7a574bb6eaff8c8fa5407c",
+      "version": "43b2df858490"
+    },
+    {
+      "id": "christmas-easter",
+      "name": "Christmas and Easter",
+      "description": "Advent, Christmas, Lent and Easter hymns and carols for every church.",
+      "count": 29,
+      "sample": [
+        "O Come, O Come, Emmanuel",
+        "Wake, Awake, for Night Is Flying",
+        "Lift Up Your Heads, Ye Mighty Gates",
+        "Joy to the World"
+      ],
+      "file": "christmas-easter.json",
+      "size": 26262,
+      "sha256": "dca941e0bad90a8845fff9d7bc0ee668526bd7ea39e3bc98c864861236a02841",
+      "version": "dca941e0bad9"
+    },
+    {
+      "id": "children",
+      "name": "Children's hymns",
+      "description": "Simple, well-loved hymns for Sunday school and children's services.",
+      "count": 14,
+      "sample": [
+        "Jesus Loves Me",
+        "All Things Bright and Beautiful",
+        "I Sing the Mighty Power of God",
+        "Saviour, Like a Shepherd Lead Us"
+      ],
+      "file": "children.json",
+      "size": 12747,
+      "sha256": "edf608287887717d273e522a9f430d48d2f40d8be79ec0e3887913ed297a78c0",
+      "version": "edf608287887"
+    }
+  ]
+}
