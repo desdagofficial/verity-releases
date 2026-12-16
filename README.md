@@ -2,13 +2,13 @@
 
 Installers for **Verity Bible Presentation**, church presentation software for Windows 10 and 11.
 
-**[Download the latest version](https://github.com/desdagofficial/verity-releases/releases/latest)**: open the latest release and download `Verity-Setup-<version>.exe` under **Assets**.
+**[Download the latest version](https://github.com/desdagofficial/verity-releases/releases/latest)** (currently **1.1.8**): open the latest release and download `Verity-Setup-<version>.exe` under **Assets**.
 
 ## Installing
 
 1. Run `Verity-Setup-<version>.exe`.
 2. If Windows SmartScreen warns about the app, click **More info**, then **Run anyway**.
-3. Verity opens with Scripture ready to show. Pro or Max: open **Settings → Licence and backup** and enter your key.
+3. Verity opens with Scripture ready to show. Pro or Max: click **Free** at the bottom right, choose **Have a licence key?**, paste the key from your email and press **Activate**.
 
 ## Updates
 
@@ -19,7 +19,7 @@ Verity updates itself. It checks for a new version every few hours, downloads it
 Each release lists the installer's SHA-256. To check yours, run this in PowerShell:
 
 ```powershell
-Get-FileHash .\Verity-Setup-1.1.3.exe -Algorithm SHA256
+Get-FileHash .\Verity-Setup-1.1.8.exe -Algorithm SHA256
 ```
 
 ---
