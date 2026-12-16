@@ -2,7 +2,7 @@
 
 Installers for **Verity Bible Presentation**, church presentation software for Windows 10 and 11.
 
-**[Download the latest version](https://github.com/desdagofficial/verity-releases/releases/latest)** (currently **1.2.3**): open the latest release and download `Verity-Setup-<version>.exe` under **Assets**.
+**[Download the latest version](https://github.com/desdagofficial/verity-releases/releases/latest)** (currently **1.3.0**): open the latest release and download `Verity-Setup-<version>.exe` under **Assets**.
 
 ## Installing
 
@@ -19,7 +19,7 @@ Verity updates itself. It checks for a new version every few hours, downloads it
 Each release lists the installer's SHA-256. To check yours, run this in PowerShell:
 
 ```powershell
-Get-FileHash .\Verity-Setup-1.2.3.exe -Algorithm SHA256
+Get-FileHash .\Verity-Setup-1.3.0.exe -Algorithm SHA256
 ```
 
 ---
