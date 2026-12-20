@@ -1,23 +1,23 @@
 {
   "verity": "hymns",
   "v": 1,
-  "made": "2026-12-16T20:14:16.103Z",
+  "made": "2026-12-20T18:22:01.035Z",
   "packs": [
     {
       "id": "modern",
       "name": "Praise and worship songs",
-      "description": "Praise and worship songs in the public domain: new songs written for Verity and given to the public domain, with the great praise songs everyone knows.",
-      "count": 26,
+      "description": "The great praise songs everyone knows, all in the public domain.",
+      "count": 16,
       "sample": [
-        "Morning Mercies",
-        "Light of the City",
-        "Hallelujah, He Is Risen",
-        "Holy Spirit, Fill This Place"
+        "To God Be the Glory",
+        "Praise Him! Praise Him!",
+        "Blessed Be the Name",
+        "Joyful, Joyful, We Adore Thee"
       ],
       "file": "modern.json",
-      "size": 23152,
-      "sha256": "05e2419a14094b617cf4a38406b6c288d42d993ba5fadf8d5df33bf3bfcffb99",
-      "version": "05e2419a1409"
+      "size": 15025,
+      "sha256": "410d116428a4e4c550e8bbd9103aad56bcf8dd39eca3d8ac95eeb1ea2c4d6540",
+      "version": "410d116428a4"
     },
     {
       "id": "methodist",
@@ -599,18 +599,6 @@
       ]
     },
     {
-      "id": "pd-christmas-night",
-      "title": "Christmas Night",
-      "author": "Written for Verity by DesDag (2026)",
-      "first": "No room was left in Bethlehem,",
-      "tags": [
-        "Christmas"
-      ],
-      "packs": [
-        "modern"
-      ]
-    },
-    {
       "id": "pd-close-to-thee",
       "title": "Close to Thee",
       "author": "Fanny Crosby (1874)",
@@ -970,18 +958,6 @@
       ]
     },
     {
-      "id": "pd-hallelujah-he-is-risen",
-      "title": "Hallelujah, He Is Risen",
-      "author": "Written for Verity by DesDag (2026)",
-      "first": "Early on the first day, while the sky was grey,",
-      "tags": [
-        "Easter"
-      ],
-      "packs": [
-        "modern"
-      ]
-    },
-    {
       "id": "pd-hallelujah-what-a-saviour",
       "title": "Hallelujah! What a Saviour!",
       "author": "Philip P. Bliss (1875)",
@@ -1165,18 +1141,6 @@
       ],
       "packs": [
         "pentecostal"
-      ]
-    },
-    {
-      "id": "pd-holy-spirit-fill-this-place",
-      "title": "Holy Spirit, Fill This Place",
-      "author": "Written for Verity by DesDag (2026)",
-      "first": "Like the wind upon the water,",
-      "tags": [
-        "Holy Spirit"
-      ],
-      "packs": [
-        "modern"
       ]
     },
     {
@@ -1593,18 +1557,6 @@
       ]
     },
     {
-      "id": "pd-light-of-the-city",
-      "title": "Light of the City",
-      "author": "Written for Verity by DesDag (2026)",
-      "first": "We are a lamp You lit in the darkness,",
-      "tags": [
-        "Mission"
-      ],
-      "packs": [
-        "modern"
-      ]
-    },
-    {
       "id": "pd-like-a-river-glorious",
       "title": "Like a River Glorious",
       "author": "Frances R. Havergal (1876)",
@@ -1670,18 +1622,6 @@
       ],
       "packs": [
         "gospel"
-      ]
-    },
-    {
-      "id": "pd-morning-mercies",
-      "title": "Morning Mercies",
-      "author": "Written for Verity by DesDag (2026)",
-      "first": "The sun is up and You were here before it,",
-      "tags": [
-        "Faithfulness"
-      ],
-      "packs": [
-        "modern"
       ]
     },
     {
@@ -1954,19 +1894,6 @@
       ]
     },
     {
-      "id": "pd-one-body-one-song",
-      "title": "One Body, One Song",
-      "author": "Written for Verity by DesDag (2026)",
-      "first": "From every tribe and every tongue,",
-      "tags": [
-        "The Church",
-        "Communion"
-      ],
-      "packs": [
-        "modern"
-      ]
-    },
-    {
       "id": "pd-onward-christian-soldiers",
       "title": "Onward, Christian Soldiers",
       "author": "Sabine Baring-Gould (1865)",
@@ -2198,19 +2125,6 @@
       ]
     },
     {
-      "id": "pd-send-me",
-      "title": "Send Me",
-      "author": "Written for Verity by DesDag (2026)",
-      "first": "I heard the call above the noise,",
-      "tags": [
-        "Consecration",
-        "Mission"
-      ],
-      "packs": [
-        "modern"
-      ]
-    },
-    {
       "id": "pd-send-the-light",
       "title": "Send the Light",
       "author": "Charles H. Gabriel (1890)",
@@ -2340,19 +2254,6 @@
       "packs": [
         "gospel",
         "pentecostal"
-      ]
-    },
-    {
-      "id": "pd-strong-tower",
-      "title": "Strong Tower",
-      "author": "Written for Verity by DesDag (2026)",
-      "first": "When the battle's at my door,",
-      "tags": [
-        "Faith",
-        "Psalms"
-      ],
-      "packs": [
-        "modern"
       ]
     },
     {
@@ -2777,30 +2678,6 @@
       ],
       "packs": [
         "gospel"
-      ]
-    },
-    {
-      "id": "pd-you-carried-me",
-      "title": "You Carried Me",
-      "author": "Written for Verity by DesDag (2026)",
-      "first": "I remember every valley,",
-      "tags": [
-        "Testimony"
-      ],
-      "packs": [
-        "modern"
-      ]
-    },
-    {
-      "id": "pd-your-word-is-a-lamp",
-      "title": "Your Word Is a Lamp",
-      "author": "Written for Verity by DesDag (2026)",
-      "first": "When the road is long and I cannot see,",
-      "tags": [
-        "The Word"
-      ],
-      "packs": [
-        "modern"
       ]
     }
   ]
