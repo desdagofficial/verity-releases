@@ -4,7 +4,7 @@
 
 Installers for **Bible Scroll** (Verity Bible Presentation), church presentation software for Windows 10 and 11.
 
-**[Download Bible Scroll](https://github.com/desdagofficial/verity-releases/releases/latest)**: open the latest release and download `Verity-Setup-<version>.exe` under **Assets**.
+**[Download Bible Scroll](https://github.com/desdagofficial/verity-releases/releases/tag/bible)**: open the **Bible Scroll** release and download `Verity-Setup-<version>.exe` under **Assets**.
 
 ### Installing
 
@@ -31,6 +31,12 @@ Installers for **Verity Broadcast**, livestream production for churches, made to
 **[Download Verity Broadcast](https://github.com/desdagofficial/verity-releases/releases/tag/broadcast)**: open the **Verity Broadcast** release and download `Verity-Broadcast-Setup-<version>.zip` under **Assets**, open it and run the installer inside. Plus or Production: open **Settings → Licence** in Verity Broadcast to buy, or paste the key from your email and press **Activate**. A Bible Scroll key doesn't unlock Broadcast.
 
 Verity Broadcast updates itself in the same way as Bible Scroll, from its own release here, and refuses any installer that isn't its own.
+
+## Verity Pew
+
+Installers for **Verity Pew**, church management for desktop, Android and iPhone.
+
+**[Download Verity Pew](https://github.com/desdagofficial/verity-releases/releases/tag/pew)**: open the **Verity Pew** release and download the installer under **Assets**.
 
 ---
 
