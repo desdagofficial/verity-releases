@@ -22,6 +22,14 @@ Each release lists the installer's SHA-256. To check yours, run this in PowerShe
 Get-FileHash .\Verity-Setup-1.3.0.exe -Algorithm SHA256
 ```
 
+## Verity Broadcast
+
+Installers for **Verity Broadcast**, livestream production for churches, made to work with Verity Bible Presentation (Windows 10 and 11).
+
+**[Download Verity Broadcast](https://github.com/desdagofficial/verity-releases/releases/tag/broadcast)**: open the **Verity Broadcast** release and download `Verity-Broadcast-Setup-<version>.zip` under **Assets**, open it and run the installer inside. Plus or Production: open **Settings → Licence** in Verity Broadcast to buy, or paste the key from your email and press **Activate**. A Verity Bible Presentation key doesn't unlock Broadcast.
+
+Verity Broadcast updates itself in the same way as Verity, from its own release here, and refuses any installer that isn't its own.
+
 ---
 
-This repository holds installers only. Verity's source code is private.
+This repository holds installers only. The source code of Verity and Verity Broadcast is private.
