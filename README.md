@@ -1,43 +1,51 @@
-# Verity Suite: downloads
+# Verity Suite downloads
 
-## Bible Scroll
+Church software for the hall, the stream and the people. Each app is free to use, with no time limit.
 
-Installers for **Bible Scroll** (Verity Bible Presentation), church presentation software for Windows 10 and 11.
+| App | What it does | Download | Website |
+| --- | --- | --- | --- |
+| **Verity Bible Presentation** | Church projection: Scripture, songs, pictures and video on the big screen | [Download](https://github.com/desdagofficial/verity-releases/releases/tag/bible) | [bible.theveritysuite.com](https://bible.theveritysuite.com) |
+| **Verity Broadcast** | Church livestreaming: cameras, sound and Scripture in one live picture | [Download](https://github.com/desdagofficial/verity-releases/releases/tag/broadcast) | [broadcast.theveritysuite.com](https://broadcast.theveritysuite.com) |
+| **Verity Pew** | Church management: members, attendance, children, giving and teams | [Download](https://github.com/desdagofficial/verity-releases/releases/tag/pew) | [pew.theveritysuite.com](https://pew.theveritysuite.com) |
 
-**[Download Bible Scroll](https://github.com/desdagofficial/verity-releases/releases/tag/bible)**: open the **Bible Scroll** release and download `Verity-Setup-<version>.exe` under **Assets**.
+You may also know Verity Bible Presentation by its nickname, **Verity Bible Scroll**. They are the same app.
 
-### Installing
+## Install
 
-1. Run `Verity-Setup-<version>.exe`.
-2. If Windows SmartScreen warns about the app, click **More info**, then **Run anyway**.
-3. Bible Scroll opens with Scripture ready to show. Pro or Max: click **Free** at the bottom right, choose **Have a licence key?**, paste the key from your email and press **Activate**.
+You need a computer with 64-bit Windows 10 or 11.
 
-### Updates
+1. Choose **Download** beside the app you want.
+2. Under **Assets**, download the file ending in `.exe`. The `latest.json` file is for the app's own updates, so you can ignore it.
+3. Run it. If Windows says it protected your PC, choose **More info**, then **Run anyway**.
 
-Bible Scroll updates itself. It checks for a new version every few hours, downloads it in the background (never on a Sunday) and installs it when you close it. Every installer is signed, and Bible Scroll refuses any installer that wasn't published here.
+Verity Pew also works in a browser at [pew.theveritysuite.com/app](https://pew.theveritysuite.com/app/). Its Android and iPhone apps are still to come.
 
-### Checking a download
+## Use a licence key
 
-Each release lists the installer's SHA-256. To check yours, run this in PowerShell:
+The free versions don't need a key. If you bought a plan, your key comes by email.
+
+- **Verity Bible Presentation:** click **Free** at the bottom right, choose **Have a licence key?**, paste the key and press **Activate**.
+- **Verity Broadcast:** open **Settings → Licence**, paste the key and press **Activate**.
+- **Verity Pew:** sign in as the church's owner and open **Plan** and paste the key under **Have a licence key?**
+
+Each app has its own plan, so a key for one doesn't unlock another. Compare plans, or save with a bundle, at [theveritysuite.com](https://theveritysuite.com/#plans).
+
+## Updates
+
+Each app checks here for a new version, downloads it in the background and installs it when you close the app. It never downloads by itself on a Sunday. Updates are signed by DesDag, and the apps refuse any that aren't.
+
+## Check a download
+
+GitHub shows a SHA-256 code beside each file under **Assets**. To compare it with the file you downloaded, run this in PowerShell with your file's name:
 
 ```powershell
-Get-FileHash .\Verity-Setup-<version>.exe -Algorithm SHA256
+Get-FileHash ".\file-you-downloaded.exe" -Algorithm SHA256
 ```
 
-## Verity Broadcast
+## Help
 
-Installers for **Verity Broadcast**, livestream production for churches, made to work with Bible Scroll (Windows 10 and 11).
-
-**[Download Verity Broadcast](https://github.com/desdagofficial/verity-releases/releases/tag/broadcast)**: open the **Verity Broadcast** release and download `Verity-Broadcast-Setup-<version>.zip` under **Assets**, open it and run the installer inside. Plus or Production: open **Settings → Licence** in Verity Broadcast to buy, or paste the key from your email and press **Activate**. A Bible Scroll key doesn't unlock Broadcast.
-
-Verity Broadcast updates itself in the same way as Bible Scroll, from its own release here, and refuses any installer that isn't its own.
-
-## Verity Pew
-
-Installers for **Verity Pew**, church management for desktop, Android and iPhone.
-
-**[Download Verity Pew](https://github.com/desdagofficial/verity-releases/releases/tag/pew)**: open the **Verity Pew** release and download the installer under **Assets**.
+Ask a question or [suggest a feature](https://bible.theveritysuite.com/request).
 
 ---
 
-This repository holds installers only. The source code of the Verity apps is private.
+Authored by DesDag. This repository holds the installers and the hymn library. The source code is private.
