@@ -26,7 +26,7 @@ The free versions don't need a key. If you bought a plan, your key comes by emai
 
 - **Verity Bible Presentation:** click **Free** at the bottom right, choose **Have a licence key?**, paste the key and press **Activate**.
 - **Verity Broadcast:** open **Settings → Licence**, paste the key and press **Activate**.
-- **Verity Pew:** sign in as the church's owner and open **Plan** and paste the key under **Have a licence key?**
+- **Verity Pew:** sign in as the church's owner, open **Plan** and paste the key under **Have a licence key?**
 
 Each app has its own plan, so a key for one doesn't unlock another. Compare plans, or save with a bundle, at [theveritysuite.com](https://theveritysuite.com/#plans).
 
