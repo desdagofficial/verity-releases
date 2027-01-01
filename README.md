@@ -4,7 +4,7 @@ Church software for the hall, the stream and the people. Each app is free to use
 
 | App | What it does | Download | Website |
 | --- | --- | --- | --- |
-| **Verity Bible Presentation** | Church projection: Scripture, songs, pictures and video on the big screen | [Download](https://github.com/desdagofficial/verity-releases/releases/tag/bible) | [bible.theveritysuite.com](https://bible.theveritysuite.com) |
+| **Verity Bible Presentation** | Church projection: Scripture as a page, songs, pictures and video on the big screen, with Bible quizzes and memory verses for children’s church | [Download](https://github.com/desdagofficial/verity-releases/releases/tag/bible) | [bible.theveritysuite.com](https://bible.theveritysuite.com) |
 | **Verity Broadcast** | Church livestreaming: cameras, sound and Scripture in one live picture | [Download](https://github.com/desdagofficial/verity-releases/releases/tag/broadcast) | [broadcast.theveritysuite.com](https://broadcast.theveritysuite.com) |
 | **Verity Pew** | Church management: members, attendance, children, giving and teams | [Download](https://github.com/desdagofficial/verity-releases/releases/tag/pew) | [pew.theveritysuite.com](https://pew.theveritysuite.com) |
 
